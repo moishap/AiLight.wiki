@@ -1,0 +1,18 @@
+:img: wiki
+
+image::{img}/images/ailight_logo.png[]
+
+*AiLight* is a custom firmware for the hackable, inexpensive Ai-Thinker LED RGBW light bulbs that has an ESP8266 at its core. Ai-Thinker LED RGBW light bulbs are being made by a Chinese company called Ai-Thinker and are available across many e-commerce sites like Amazon, eBay, AliExpress, etc.
+
+Current Stable Release: **v0.5.0** (Please read the https://github.com/stelgenhof/AiLight/blob/master/CHANGELOG.md[changelog] for detailed information).
+
+So, why a custom firmware?
+
+* You can add functionality the original manufacturer hasn't thought of (yet)
+* You can integrate with other devices or systems like for example Home Assistant
+* You can ensure it is private (only you know when the lights are on)
+* It is a great project to learn something new... and it is super fun!
+
+Want to join the fun as well? Head over to the "Getting Started" section on the right... and start your tinkering journey!
+
+image::https://www.sachatelgenhof.nl/user/pages/02.blog/ailight/screen_combo_m.png[]
